@@ -1,7 +1,5 @@
-Music-Morphe: 9.35.54  
 Music-Morphe-dev: 9.35.54  
 Music-Morphe-dev-exp: 9.47.52  
-YouTube-Morphe: 21.35.448  
 YouTube-Morphe-dev: 21.35.448  
 YouTube-Morphe-dev-exp: 21.47.483  
 
@@ -10,7 +8,10 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: MorpheApp/morphe-patches/patches-2.5.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)
+Patches: MorpheApp/morphe-patches/patches-2.6.0-dev.1.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1)
 
 CLI: MorpheApp/morphe-desktop/morphe-desktop-2.6.3-all.jar    
+
+Skipped:  
+Patches: MorpheApp/morphe-patches/patches-2.5.0.mpp    
