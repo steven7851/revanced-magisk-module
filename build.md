@@ -16,3 +16,7 @@ Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp
 CLI: MorpheApp/morphe-desktop/morphe-desktop-2.7.0-all.jar  
 Patches: MorpheApp/morphe-patches/patches-2.6.1-dev.1.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.1-dev.1)  
+
+Skipped:  
+Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
+Patches: MorpheApp/morphe-patches/patches-2.6.1-dev.1.mpp    
