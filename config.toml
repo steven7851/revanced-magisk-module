@@ -121,7 +121,7 @@ version = "experimental"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-direct-dlurl = "https://github.com/steven7851/revanced-magisk-module/releases/download/1/com.google.android.youtube-21.50.524-arm64-v8a.apk"
+direct-dlurl = "https://github.com/steven7851/revanced-magisk-module/releases/download/1/com.google.android.youtube-21.51.370-arm64-v8a.apk"
 arch = "arm64-v8a"
 patcher-args = """\
   --striplibs arm64-v8a \
